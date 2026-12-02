@@ -4,7 +4,7 @@
   "market": "JP",
   "currency": "JPY",
   "source": "jquants",
-  "fetchedAt": "2026-11-10T02:24:24.686Z",
+  "fetchedAt": "2026-12-02T06:08:59.353Z",
   "data": [
     {
       "date": "2024-11-21",
@@ -3812,13 +3812,157 @@
       "close": 2494,
       "volume": 314362,
       "sourceIndex": 422
+    },
+    {
+      "date": "2026-08-19",
+      "open": 2339,
+      "high": 2404,
+      "low": 2308,
+      "close": 2338,
+      "volume": 490997,
+      "sourceIndex": 423
+    },
+    {
+      "date": "2026-08-20",
+      "open": 2370,
+      "high": 2370,
+      "low": 2307,
+      "close": 2351,
+      "volume": 278192,
+      "sourceIndex": 424
+    },
+    {
+      "date": "2026-08-21",
+      "open": 2301,
+      "high": 2373,
+      "low": 2301,
+      "close": 2370,
+      "volume": 128254,
+      "sourceIndex": 425
+    },
+    {
+      "date": "2026-08-24",
+      "open": 2409,
+      "high": 2409,
+      "low": 2322,
+      "close": 2329,
+      "volume": 120542,
+      "sourceIndex": 426
+    },
+    {
+      "date": "2026-08-25",
+      "open": 2285,
+      "high": 2340,
+      "low": 2247,
+      "close": 2340,
+      "volume": 212770,
+      "sourceIndex": 427
+    },
+    {
+      "date": "2026-08-26",
+      "open": 2327,
+      "high": 2345,
+      "low": 2268,
+      "close": 2343,
+      "volume": 186181,
+      "sourceIndex": 428
+    },
+    {
+      "date": "2026-08-27",
+      "open": 2393,
+      "high": 2403,
+      "low": 2306,
+      "close": 2359,
+      "volume": 197211,
+      "sourceIndex": 429
+    },
+    {
+      "date": "2026-08-28",
+      "open": 2350,
+      "high": 2382,
+      "low": 2326,
+      "close": 2329,
+      "volume": 116208,
+      "sourceIndex": 430
+    },
+    {
+      "date": "2026-08-31",
+      "open": 2229,
+      "high": 2310,
+      "low": 2213,
+      "close": 2310,
+      "volume": 367701,
+      "sourceIndex": 431
+    },
+    {
+      "date": "2026-09-01",
+      "open": 2281,
+      "high": 2292,
+      "low": 2224,
+      "close": 2284,
+      "volume": 176750,
+      "sourceIndex": 432
+    },
+    {
+      "date": "2026-09-02",
+      "open": 2217,
+      "high": 2234,
+      "low": 2200,
+      "close": 2215,
+      "volume": 154267,
+      "sourceIndex": 433
+    },
+    {
+      "date": "2026-09-03",
+      "open": 2236,
+      "high": 2247,
+      "low": 2198,
+      "close": 2231,
+      "volume": 103983,
+      "sourceIndex": 434
+    },
+    {
+      "date": "2026-09-04",
+      "open": 2231,
+      "high": 2267,
+      "low": 2220,
+      "close": 2255,
+      "volume": 115247,
+      "sourceIndex": 435
+    },
+    {
+      "date": "2026-09-07",
+      "open": 2350,
+      "high": 2376,
+      "low": 2329,
+      "close": 2364,
+      "volume": 540466,
+      "sourceIndex": 436
+    },
+    {
+      "date": "2026-09-08",
+      "open": 2354,
+      "high": 2401,
+      "low": 2290,
+      "close": 2300,
+      "volume": 129385,
+      "sourceIndex": 437
+    },
+    {
+      "date": "2026-09-09",
+      "open": 2300,
+      "high": 2332,
+      "low": 2261,
+      "close": 2272,
+      "volume": 127892,
+      "sourceIndex": 438
     }
   ],
   "priceAdjustment": "SPLIT_ADJUSTED",
   "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
   "validation": {
     "valid": true,
-    "acceptedRows": 423,
+    "acceptedRows": 439,
     "rejectedRows": 0,
     "warnings": []
   }
