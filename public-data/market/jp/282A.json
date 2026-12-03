@@ -4,7 +4,7 @@
   "market": "JP",
   "currency": "JPY",
   "source": "jquants",
-  "fetchedAt": "2026-12-02T06:08:59.353Z",
+  "fetchedAt": "2026-12-03T10:39:54.653Z",
   "data": [
     {
       "date": "2024-11-21",
@@ -3956,13 +3956,22 @@
       "close": 2272,
       "volume": 127892,
       "sourceIndex": 438
+    },
+    {
+      "date": "2026-09-10",
+      "open": 2253,
+      "high": 2300,
+      "low": 2238,
+      "close": 2300,
+      "volume": 109662,
+      "sourceIndex": 439
     }
   ],
   "priceAdjustment": "SPLIT_ADJUSTED",
   "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
   "validation": {
     "valid": true,
-    "acceptedRows": 439,
+    "acceptedRows": 440,
     "rejectedRows": 0,
     "warnings": []
   }
