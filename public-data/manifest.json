@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:07:35.371Z",
+  "generatedAt": "2026-12-08T20:51:15.803Z",
   "providers": {
     "jquants": "configured",
     "alphaVantage": "configured",
@@ -49,7 +49,7 @@
       "provider": "alpha-vantage",
       "rows": 100,
       "latestDate": "2026-12-07",
-      "fetchedAt": "2026-12-07T22:08:27.384Z",
+      "fetchedAt": "2026-12-08T20:52:08.046Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -61,7 +61,7 @@
       "provider": "alpha-vantage",
       "rows": 100,
       "latestDate": "2026-12-07",
-      "fetchedAt": "2026-12-07T22:08:42.591Z",
+      "fetchedAt": "2026-12-08T20:52:23.251Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -73,7 +73,7 @@
       "provider": "alpha-vantage",
       "rows": 100,
       "latestDate": "2026-12-07",
-      "fetchedAt": "2026-12-07T22:08:57.780Z",
+      "fetchedAt": "2026-12-08T20:52:38.464Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
