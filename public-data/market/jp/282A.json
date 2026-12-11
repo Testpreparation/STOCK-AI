@@ -4,7 +4,7 @@
   "market": "JP",
   "currency": "JPY",
   "source": "jquants",
-  "fetchedAt": "2026-12-03T10:39:54.653Z",
+  "fetchedAt": "2026-12-11T02:00:22.028Z",
   "data": [
     {
       "date": "2024-11-21",
@@ -3965,13 +3965,67 @@
       "close": 2300,
       "volume": 109662,
       "sourceIndex": 439
+    },
+    {
+      "date": "2026-09-11",
+      "open": 2204,
+      "high": 2211,
+      "low": 2151,
+      "close": 2196,
+      "volume": 300428,
+      "sourceIndex": 440
+    },
+    {
+      "date": "2026-09-14",
+      "open": 2117,
+      "high": 2162,
+      "low": 2082,
+      "close": 2157,
+      "volume": 373982,
+      "sourceIndex": 441
+    },
+    {
+      "date": "2026-09-15",
+      "open": 2107,
+      "high": 2183,
+      "low": 2097,
+      "close": 2151,
+      "volume": 113701,
+      "sourceIndex": 442
+    },
+    {
+      "date": "2026-09-16",
+      "open": 2165,
+      "high": 2177,
+      "low": 2117,
+      "close": 2177,
+      "volume": 127052,
+      "sourceIndex": 443
+    },
+    {
+      "date": "2026-09-17",
+      "open": 2204,
+      "high": 2207,
+      "low": 2130,
+      "close": 2141,
+      "volume": 117724,
+      "sourceIndex": 444
+    },
+    {
+      "date": "2026-09-18",
+      "open": 2180,
+      "high": 2261,
+      "low": 2180,
+      "close": 2260,
+      "volume": 168762,
+      "sourceIndex": 445
     }
   ],
   "priceAdjustment": "SPLIT_ADJUSTED",
   "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
   "validation": {
     "valid": true,
-    "acceptedRows": 440,
+    "acceptedRows": 446,
     "rejectedRows": 0,
     "warnings": []
   }

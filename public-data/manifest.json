@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:42:12.409Z",
+  "generatedAt": "2026-12-11T01:59:40.227Z",
   "providers": {
     "jquants": "configured",
     "alphaVantage": "configured",
@@ -9,9 +9,33 @@
     {
       "market": "JP",
       "symbol": "7203",
+      "file": "/public-data/market/jp/7203.json",
+      "provider": "jquants",
+      "rows": 489,
+      "latestDate": "2026-09-18",
+      "fetchedAt": "2026-12-11T01:59:41.496Z",
+      "priceAdjustment": "SPLIT_ADJUSTED",
+      "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
+      "status": "updated"
+    },
+    {
+      "market": "JP",
+      "symbol": "7203",
       "provider": "jquants-fins-summary",
       "fundamentalsFile": "/public-data/fundamentals/jp/7203.json",
       "periods": 2,
+      "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
+      "status": "updated"
+    },
+    {
+      "market": "JP",
+      "symbol": "6758",
+      "file": "/public-data/market/jp/6758.json",
+      "provider": "jquants",
+      "rows": 489,
+      "latestDate": "2026-09-18",
+      "fetchedAt": "2026-12-11T01:59:54.996Z",
+      "priceAdjustment": "SPLIT_ADJUSTED",
       "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
       "status": "updated"
     },
@@ -27,9 +51,33 @@
     {
       "market": "JP",
       "symbol": "7011",
+      "file": "/public-data/market/jp/7011.json",
+      "provider": "jquants",
+      "rows": 489,
+      "latestDate": "2026-09-18",
+      "fetchedAt": "2026-12-11T02:00:08.526Z",
+      "priceAdjustment": "SPLIT_ADJUSTED",
+      "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
+      "status": "updated"
+    },
+    {
+      "market": "JP",
+      "symbol": "7011",
       "provider": "jquants-fins-summary",
       "fundamentalsFile": "/public-data/fundamentals/jp/7011.json",
       "periods": 2,
+      "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
+      "status": "updated"
+    },
+    {
+      "market": "JP",
+      "symbol": "282A",
+      "file": "/public-data/market/jp/282A.json",
+      "provider": "jquants",
+      "rows": 446,
+      "latestDate": "2026-09-18",
+      "fetchedAt": "2026-12-11T02:00:22.028Z",
+      "priceAdjustment": "SPLIT_ADJUSTED",
       "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
       "status": "updated"
     },
@@ -48,8 +96,8 @@
       "file": "/public-data/market/us/AAPL.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-09",
-      "fetchedAt": "2026-12-09T23:43:04.323Z",
+      "latestDate": "2026-12-10",
+      "fetchedAt": "2026-12-11T02:00:34.340Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -60,8 +108,8 @@
       "file": "/public-data/market/us/MSFT.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-09",
-      "fetchedAt": "2026-12-09T23:43:19.515Z",
+      "latestDate": "2026-12-10",
+      "fetchedAt": "2026-12-11T02:00:49.406Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -72,8 +120,8 @@
       "file": "/public-data/market/us/IONQ.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-09",
-      "fetchedAt": "2026-12-09T23:43:34.642Z",
+      "latestDate": "2026-12-10",
+      "fetchedAt": "2026-12-11T02:01:04.469Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -100,30 +148,5 @@
       "status": "updated"
     }
   ],
-  "warnings": [
-    {
-      "market": "JP",
-      "symbol": "7203",
-      "code": "HTTP_ERROR",
-      "message": "J-Quants request failed (HTTP 400)"
-    },
-    {
-      "market": "JP",
-      "symbol": "6758",
-      "code": "HTTP_ERROR",
-      "message": "J-Quants request failed (HTTP 400)"
-    },
-    {
-      "market": "JP",
-      "symbol": "7011",
-      "code": "HTTP_ERROR",
-      "message": "J-Quants request failed (HTTP 400)"
-    },
-    {
-      "market": "JP",
-      "symbol": "282A",
-      "code": "HTTP_ERROR",
-      "message": "J-Quants request failed (HTTP 400)"
-    }
-  ]
+  "warnings": []
 }
