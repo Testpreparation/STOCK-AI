@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:39:34.269Z",
+  "generatedAt": "2026-12-16T03:56:44.108Z",
   "providers": {
     "jquants": "configured",
     "alphaVantage": "configured",
@@ -13,7 +13,7 @@
       "provider": "jquants",
       "rows": 486,
       "latestDate": "2026-09-18",
-      "fetchedAt": "2026-12-15T05:39:35.433Z",
+      "fetchedAt": "2026-12-16T03:56:45.486Z",
       "priceAdjustment": "SPLIT_ADJUSTED",
       "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
       "status": "updated"
@@ -34,7 +34,7 @@
       "provider": "jquants",
       "rows": 486,
       "latestDate": "2026-09-18",
-      "fetchedAt": "2026-12-15T05:39:48.719Z",
+      "fetchedAt": "2026-12-16T03:56:58.969Z",
       "priceAdjustment": "SPLIT_ADJUSTED",
       "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
       "status": "updated"
@@ -55,7 +55,7 @@
       "provider": "jquants",
       "rows": 486,
       "latestDate": "2026-09-18",
-      "fetchedAt": "2026-12-15T05:40:02.254Z",
+      "fetchedAt": "2026-12-16T03:57:12.464Z",
       "priceAdjustment": "SPLIT_ADJUSTED",
       "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
       "status": "updated"
@@ -76,7 +76,7 @@
       "provider": "jquants",
       "rows": 446,
       "latestDate": "2026-09-18",
-      "fetchedAt": "2026-12-15T05:40:15.690Z",
+      "fetchedAt": "2026-12-16T03:57:25.977Z",
       "priceAdjustment": "SPLIT_ADJUSTED",
       "delayPolicy": "FREE_PLAN_12_WEEK_DELAY",
       "status": "updated"
@@ -96,8 +96,8 @@
       "file": "/public-data/market/us/AAPL.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-14",
-      "fetchedAt": "2026-12-15T05:40:28.125Z",
+      "latestDate": "2026-12-15",
+      "fetchedAt": "2026-12-16T03:57:38.311Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -108,8 +108,8 @@
       "file": "/public-data/market/us/MSFT.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-14",
-      "fetchedAt": "2026-12-15T05:40:43.313Z",
+      "latestDate": "2026-12-15",
+      "fetchedAt": "2026-12-16T03:57:53.459Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -120,8 +120,8 @@
       "file": "/public-data/market/us/IONQ.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-14",
-      "fetchedAt": "2026-12-15T05:40:58.468Z",
+      "latestDate": "2026-12-15",
+      "fetchedAt": "2026-12-16T03:58:08.541Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
