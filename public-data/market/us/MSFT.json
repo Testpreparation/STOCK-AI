@@ -4,7 +4,7 @@
   "market": "US",
   "currency": "USD",
   "source": "alpha-vantage",
-  "fetchedAt": "2026-12-16T03:57:53.459Z",
+  "fetchedAt": "2026-12-16T19:08:54.118Z",
   "data": [
     {
       "date": "2026-07-27",
@@ -903,7 +903,7 @@
       "high": 436.3,
       "low": 421.42,
       "close": 422.28,
-      "volume": 30363152,
+      "volume": 31120701,
       "sourceIndex": 99
     }
   ],
