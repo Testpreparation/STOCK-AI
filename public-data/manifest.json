@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:12:00.620Z",
+  "generatedAt": "2026-12-22T16:09:18.452Z",
   "providers": {
     "jquants": "configured",
     "alphaVantage": "configured",
@@ -48,8 +48,8 @@
       "file": "/public-data/market/us/AAPL.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-18",
-      "fetchedAt": "2026-12-21T18:12:52.414Z",
+      "latestDate": "2026-12-21",
+      "fetchedAt": "2026-12-22T16:10:10.469Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -60,8 +60,8 @@
       "file": "/public-data/market/us/MSFT.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-18",
-      "fetchedAt": "2026-12-21T18:13:07.548Z",
+      "latestDate": "2026-12-21",
+      "fetchedAt": "2026-12-22T16:10:25.642Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
@@ -72,8 +72,8 @@
       "file": "/public-data/market/us/IONQ.json",
       "provider": "alpha-vantage",
       "rows": 100,
-      "latestDate": "2026-12-18",
-      "fetchedAt": "2026-12-21T18:13:22.693Z",
+      "latestDate": "2026-12-21",
+      "fetchedAt": "2026-12-22T16:10:40.843Z",
       "priceAdjustment": "RAW_UNADJUSTED",
       "delayPolicy": null,
       "status": "updated"
